@@ -1,0 +1,5 @@
+﻿node_modules/
+.env
+studio-db.json
+studio-db.json.tmp
+uploads/
